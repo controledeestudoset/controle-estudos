@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidade — Controle de Estudos - ET</title>
+  <style>
+    :root { --bg: #0b1120; --card: #1e293b; --text: #f8fafc; --muted: #94a3b8; --accent: #38bdf8; --ok: #10b981; --border: #334155; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.65; padding: 32px 16px 64px; }
+    .wrap { max-width: 820px; margin: 0 auto; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 28px; margin-bottom: 18px; }
+    h1 { font-size: 1.6rem; margin-bottom: 6px; }
+    h2 { font-size: 1.12rem; margin: 18px 0 8px; color: var(--accent); }
+    p, li { font-size: 0.96rem; color: #e2e8f0; margin-bottom: 8px; }
+    ul { padding-left: 22px; margin-bottom: 10px; }
+    .sub { color: var(--muted); font-size: 0.88rem; }
+    a { color: var(--accent); }
+    .badge { display: inline-block; background: rgba(16,185,129,.15); color: var(--ok); border: 1px solid var(--ok); border-radius: 999px; padding: 3px 12px; font-size: 0.78rem; font-weight: 700; margin-bottom: 12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <span class="badge">Sem cadastro · Sem anúncios</span>
+      <h1>Política de Privacidade — Controle de Estudos - ET</h1>
+      <p class="sub">Última atualização: dezembro de 2026</p>
+
+      <h2>1. Resumo direto</h2>
+      <p>O <strong>Controle de Estudos - ET</strong> funciona no seu próprio navegador. <strong>Não temos banco de dados central nem rastreadores de publicidade.</strong> Seus registros ficam no seu aparelho e, se você quiser, no seu Google Drive.</p>
+      <p><strong>A exceção são os recursos de inteligência artificial (IA), que são opcionais.</strong> Quando você usa um deles, os dados necessários para responder saem do seu aparelho e vão para o Google. A seção 4 explica o que é enviado.</p>
+
+      <h2>2. Onde os seus dados ficam guardados</h2>
+      <ul>
+        <li><strong>No seu aparelho:</strong> todos os registros de estudo, ciclos, metas, matérias e preferências visuais ficam salvos localmente no armazenamento do seu navegador (<code>localStorage</code>).</li>
+        <li><strong>No seu Google Drive (opcional):</strong> caso você opte por ativar o recurso <em>Sincronizar</em> e faça login com sua conta Google, uma cópia dos seus dados de estudo é salva diretamente na <strong>sua própria conta do Google Drive</strong>, dentro da pasta oculta exclusiva do aplicativo (<code>appDataFolder</code>).</li>
+      </ul>
+
+      <h2>3. Uso dos dados da Conta Google (Google Drive API)</h2>
+      <p>Quando você conecta sua conta Google para sincronização entre aparelhos:</p>
+      <ul>
+        <li>O aplicativo solicita exclusivamente o escopo restrito ao próprio aplicativo: <code>https://www.googleapis.com/auth/drive.appdata</code>.</li>
+        <li>Esse escopo permite ao aplicativo ler e gravar <strong>apenas o arquivo de dados criado por ele mesmo</strong> (<code>estudo-total-dados.json</code>) na pasta oculta do aplicativo no seu Google Drive.</li>
+        <li>O aplicativo <strong>não tem permissão para ver, listar, abrir, modificar ou excluir</strong> nenhum outro arquivo, pasta, foto ou documento do seu Google Drive.</li>
+        <li>A comunicação ocorre diretamente entre o seu navegador e os servidores oficiais do Google (<code>googleapis.com</code>). O token de acesso à sua conta não é enviado a mais ninguém, nem ao responsável pela publicação da página.</li>
+        <li>O arquivo guardado no Drive não é enviado à IA. Mas os recursos de IA usam registros de estudo que estão no seu aparelho, e eles podem ter chegado ali pela sincronização.</li>
+        <li>O endereço de e-mail da conta conectada pode ser consultado localmente apenas para facilitar a renovação automática de sessão no mesmo navegador (<code>login_hint</code>), ficando salvo somente no seu próprio aparelho.</li>
+      </ul>
+      <p>O uso e a transferência de informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
+
+      <h2>4. Recursos de inteligência artificial (opcionais)</h2>
+      <p><strong>Quando há envio:</strong> só quando você abre ou aciona um recurso de IA. Quem não usa esses recursos não envia nada à IA.</p>
+      <p><strong>Idade:</strong> os recursos de IA são só para <strong>maiores de 18 anos</strong>, como exigem os termos do Google. O site pede essa confirmação antes do primeiro envio em cada navegador.</p>
+      <p><strong>Caminho dos dados:</strong> do seu navegador, eles passam por um servidor intermediário, mantido pelo responsável por este site na <strong>Cloudflare</strong>, e seguem para a <strong>API Gemini, do Google</strong>, que gera a resposta.</p>
+      <p><strong>O que cada recurso envia:</strong></p>
+      <ul>
+        <li><strong>Guia (chat de ajuda):</strong> sua pergunta, as últimas mensagens da conversa e um resumo do seu uso: a tela aberta, os 8 registros mais recentes do Diário (data, matéria, assunto, minutos, questões e acertos), o andamento das matérias, as matérias pausadas, as revisões pendentes, os simulados iniciados e se a sincronização está ligada.</li>
+        <li><strong>Mentor IA:</strong> nome do concurso, dias até a prova, matérias, pontos e horas de estudo.</li>
+        <li><strong>Importar edital:</strong> o PDF ou o texto que você enviar.</li>
+        <li><strong>Correlacionar com o TEC:</strong> os tópicos do edital e os assuntos da planilha do TEC que você importou.</li>
+        <li><strong>Análise do simulado:</strong> suas estatísticas de acertos, erros e favoritas.</li>
+        <li><strong>Verificação de atualização do simulado:</strong> o conteúdo das questões, sem as suas respostas. Este recurso também usa a busca do Google.</li>
+      </ul>
+      <p>Sua <strong>chave de acesso</strong> ao site vai junto até o servidor intermediário, para liberar o uso e limitar a quantidade de pedidos. Ela não é repassada ao Gemini. O site não inclui o seu e-mail nem a sua senha nesses envios.</p>
+      <p><strong>O que é guardado:</strong> o servidor intermediário foi programado para repassar o pedido e devolver a resposta, sem gravar o conteúdo. A Cloudflare e o Google podem tratar dados técnicos da conexão, como o endereço IP de quem se conecta a eles, conforme as regras de cada um.</p>
+      <p><strong>Como o Google pode usar o conteúdo:</strong> este site foi feito para funcionar com a cota gratuita da API Gemini. Nessa cota, segundo os <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">termos do Google</a>, o que é enviado e as respostas podem ser usados para melhorar os produtos dele e podem ser lidos por revisores humanos. Na busca do Google, o conteúdo fica guardado por 30 dias.</p>
+      <p><strong>Por isso, não escreva nem envie à IA dados pessoais, sigilosos ou de outras pessoas.</strong> Isso vale para o chat, para os textos colados e para os PDFs.</p>
+
+      <h2>5. Compartilhamento de dados e cookies</h2>
+      <p>Não vendemos nem alugamos seus dados. Fora dos recursos de IA descritos na seção 4 e da sincronização com a sua própria conta Google, seus registros de estudo não são enviados a ninguém. Não utilizamos cookies de rastreamento ou ferramentas de análise de tráfego.</p>
+
+      <h2>6. Controle, exportação e exclusão dos seus dados</h2>
+      <ul>
+        <li><strong>Exportar backup:</strong> você pode baixar todos os seus dados a qualquer momento no menu <em>Backup e dados</em> (arquivo <code>.json</code>) ou exportar suas planilhas em <code>.xlsx</code>.</li>
+        <li><strong>Desconectar o Google Drive:</strong> você pode desligar a sincronização a qualquer momento em <em>Sincronizar → Desligar neste aparelho</em> ou revogar o acesso diretamente na página de <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Permissões da sua Conta Google</a>.</li>
+        <li><strong>Apagar dados:</strong> você pode apagar todos os seus registros no menu <em>Backup e dados → Zerar tudo</em>, bem como remover os dados ocultos do aplicativo nas configurações do seu Google Drive (<em>Configurações → Gerenciar aplicativos</em>). Isso não apaga o que já tiver sido enviado à IA.</li>
+      </ul>
+
+      <p style="margin-top:20px"><a href="index.html">← Voltar para o Controle de Estudos - ET</a></p>
+    </div>
+  </div>
+</body>
+</html>
