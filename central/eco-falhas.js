@@ -1,0 +1,112 @@
+/* Central de Estudos — Economia › Falhas de mercado e funções do governo. Conteúdo autoral; ids FIXOS. */
+centralAdd({
+  id: 'eco-falhas', revisado: '2026-12-26',
+  fontes: 'Teoria consagrada de finanças públicas; exemplos e contas próprios, conferidos por cálculo',
+  resumo: [
+    { t: '🏮 Tipos de bens', ini: 'há bens que todos usam ao mesmo tempo e ninguém consegue barrar, como a luz do poste. Se ninguém é obrigado a pagar, quase ninguém paga.', h: `
+      <p>Duas perguntas: o uso de um <b>tira</b> do outro (<b>rival</b>)? Dá para <b>barrar</b> quem não paga (<b>excludente</b>)?</p>
+      <div class="ce-tw"><table class="tbl"><thead><tr><th>Bem</th><th>Rival</th><th>Excludente</th></tr></thead><tbody>
+      <tr><td><b>Privado</b> (sanduíche)</td><td>Sim</td><td>Sim</td></tr>
+      <tr><td><b>Público</b> (defesa nacional)</td><td><b>Não</b></td><td><b>Não</b></td></tr>
+      <tr><td><b>De clube</b> (TV por assinatura)</td><td>Não</td><td>Sim</td></tr>
+      <tr><td><b>Recurso comum</b> (peixe no mar)</td><td>Sim</td><td>Não</td></tr></tbody></table></div>
+      <p><b>Carona (free rider):</b> usa sem pagar. Por isso o mercado oferece bem público <b>de menos</b>.</p>
+      <p><b>Tragédia dos comuns:</b> o recurso comum é usado <b>demais</b>.</p>
+      <p><b>Atenção:</b> “público” aqui <b>não</b> quer dizer “do governo”.</p>` },
+    { t: '🏭 Externalidades', ini: 'é quando a sua ação afeta quem não participou do negócio. A fábrica suja o rio e o vizinho paga a conta.', h: `
+      <div class="ce-tw"><table class="tbl"><thead><tr><th>Tipo</th><th>O mercado produz</th><th>Remédio</th></tr></thead><tbody>
+      <tr><td><b>Negativa</b> (poluição)</td><td><b>Demais</b></td><td>Imposto, limite, licença</td></tr>
+      <tr><td><b>Positiva</b> (vacina)</td><td><b>De menos</b></td><td>Subsídio, oferta pública</td></tr></tbody></table></div>
+      <ul><li><b>Negativa na produção:</b> custo social <b>maior</b> que o privado.</li><li><b>Positiva no consumo:</b> benefício social <b>maior</b> que o privado.</li>
+      <li><b>Imposto de Pigou:</b> faz quem polui pagar o <b>custo externo</b>.</li>
+      <li><b>Teorema de Coase:</b> com direitos bem definidos e <b>custo de transação baixo</b>, as partes negociam e chegam à solução eficiente.</li></ul>` },
+    { t: '🙈 Informação assimétrica', ini: 'um lado do negócio sabe mais do que o outro. Quem vende o carro usado conhece o defeito; quem compra, não.', h: `
+      <div class="ce-tw"><table class="tbl"><thead><tr><th>Problema</th><th>Quando</th><th>Exemplo</th></tr></thead><tbody>
+      <tr><td><b>Seleção adversa</b></td><td><b>Antes</b> do contrato: característica oculta</td><td>Só os mais doentes procuram o plano de saúde</td></tr>
+      <tr><td><b>Risco moral</b></td><td><b>Depois</b> do contrato: ação oculta</td><td>Com seguro, a pessoa cuida menos do carro</td></tr></tbody></table></div>
+      <p><b>Remédios:</b></p>
+      <ul><li><b>Sinalização:</b> quem sabe mais <b>mostra</b> a qualidade, como a garantia do vendedor.</li><li><b>Filtragem:</b> quem sabe menos <b>separa</b> os perfis, como o exame prévio.</li><li><b>Franquia</b> no seguro: reduz o risco moral.</li></ul>` },
+    { t: '⚡ Monopólio natural e outras falhas', ini: 'às vezes sai mais barato ter uma empresa só. Duas redes de água na mesma rua seriam desperdício.', h: `
+      <p><b>Monopólio natural:</b> custo fixo alto e <b>economia de escala</b>. Uma empresa atende todo o mercado com <b>custo menor</b> que várias.</p>
+      <p><b>Resposta do governo:</b> <b>regular</b> preço e qualidade, ou produzir diretamente.</p>
+      <p><b>Outras falhas:</b></p>
+      <ul><li><b>mercados incompletos:</b> o bem não é oferecido, mesmo havendo quem pague o seu custo;</li><li><b>poder de mercado:</b> poucos vendedores mandam no preço;</li><li>desemprego e inflação.</li></ul>
+      <p><b>Bem meritório:</b> a sociedade considera importante e o governo estimula, como a educação. Ele <b>pode ser</b> rival e excludente: não é o mesmo que bem público.</p>` },
+    { t: '🏛️ Funções do governo (Musgrave)', ini: 'o governo entra em três frentes: oferecer o que falta, dividir melhor a renda e segurar a economia nas crises.', h: `
+      <div class="ce-tw"><table class="tbl"><thead><tr><th>Função</th><th>O que faz</th><th>Exemplo</th></tr></thead><tbody>
+      <tr><td><b>Alocativa</b></td><td>Oferece bens e corrige falhas</td><td>Iluminação, defesa</td></tr>
+      <tr><td><b>Distributiva</b></td><td>Melhora a divisão da renda</td><td>Imposto progressivo, transferência aos pobres</td></tr>
+      <tr><td><b>Estabilizadora</b></td><td>Cuida de emprego, preços e crescimento</td><td>Gasto maior na recessão</td></tr></tbody></table></div>
+      <p>Uma mesma política pode atender a <b>mais de uma</b> função.</p>
+      <p><b>Falha de governo:</b> a intervenção também pode errar, por falta de informação, custo alto ou captura por grupos de interesse.</p>` }
+  ],
+  bizus: ['Bem público: dois “nãos”. Não rival e não excludente.', 'Negativa sobra; positiva falta.', 'Seleção vem antes; moral vem depois.', 'Uma rede só sai mais barata: monopólio natural.', 'ADE: Alocativa, Distributiva, Estabilizadora.'],
+  jogos: [
+    { id: 'fm-j1', tipo: 'liga', t: 'Que tipo de bem?', op: ['Público', 'De clube', 'Recurso comum'], itens: [
+      { q: 'Defesa nacional', r: 0, e: 'Nem rival, nem excludente.' }, { q: 'Peixes em mar aberto', r: 2, e: 'Rival, mas sem como barrar.' }, { q: 'TV por assinatura', r: 1, e: 'Dá para barrar, mas um não tira do outro.' }] },
+    { id: 'fm-j2', tipo: 'separa', t: 'Externalidade positiva ou negativa?', op: ['Positiva', 'Negativa'], itens: [
+      { q: 'Vacina que protege os vizinhos', r: 0, e: 'Beneficia terceiros.' }, { q: 'Fumaça da fábrica', r: 1, e: 'Prejudica terceiros.' }, { q: 'O mercado produz de menos', r: 0, e: 'Quem decide ignora o ganho dos outros.' }] },
+    { id: 'fm-j3', tipo: 'separa', t: 'Seleção adversa ou risco moral?', op: ['Seleção adversa', 'Risco moral'], itens: [
+      { q: 'Segurado passa a dirigir sem cuidado', r: 1, e: 'É ação depois do contrato.' }, { q: 'Só carros ruins ficam à venda', r: 0, e: 'É qualidade oculta antes do contrato.' }, { q: 'Só doentes procuram o plano', r: 0, e: 'É característica oculta antes do contrato.' }] },
+    { id: 'fm-j4', tipo: 'separa', t: 'É típico de monopólio natural?', op: ['Sim', 'Não'], itens: [
+      { q: 'Rede de água e esgoto', r: 0, e: 'Duplicar a rede sairia mais caro.' }, { q: 'Padarias do bairro', r: 1, e: 'Várias podem concorrer.' }, { q: 'Custo médio que cai com a escala', r: 0, e: 'É a marca desse caso.' }] },
+    { id: 'fm-j5', tipo: 'liga', t: 'Que função do governo?', op: ['Alocativa', 'Distributiva', 'Estabilizadora'], itens: [
+      { q: 'Iluminação das ruas', r: 0, e: 'Oferece bem público.' }, { q: 'Obras para reduzir o desemprego na crise', r: 2, e: 'Busca segurar a economia.' }, { q: 'Transferência de renda aos pobres', r: 1, e: 'Melhora a divisão da renda.' }] }
+  ],
+  lei: [],
+  subs: [['bem', 'Tipos de bens'], ['ext', 'Externalidades'], ['inf', 'Informação assimétrica'], ['mon', 'Monopólio natural e outras'], ['fun', 'Funções do governo']],
+  tec: [],
+  cards: [
+    { id: 'fm-c1', f: 'Duas marcas do bem público puro?', v: '<b>Não rival</b> e <b>não excludente</b>' },
+    { id: 'fm-c2', f: 'O que é o carona (free rider)?', v: 'Quem <b>usa sem pagar</b>.' },
+    { id: 'fm-c3', f: 'Bem de clube × recurso comum?', v: '• Clube: <b>excludente</b>, não rival<br>• Comum: <b>rival</b>, não excludente' },
+    { id: 'fm-c4', f: 'Externalidade negativa: produção e remédio?', v: 'Produz <b>demais</b>; remédio: <b>imposto</b>' },
+    { id: 'fm-c5', f: 'Externalidade positiva: produção e remédio?', v: 'Produz <b>de menos</b>; remédio: <b>subsídio</b>' },
+    { id: 'fm-c6', f: 'Condições do teorema de Coase?', v: '• <b>Direitos</b> bem definidos<br>• Custo de transação <b>baixo</b>' },
+    { id: 'fm-c7', f: 'Seleção adversa × risco moral?', v: '• Seleção: <b>antes</b> do contrato<br>• Risco moral: <b>depois</b>' },
+    { id: 'fm-c8', f: 'Marca do monopólio natural?', v: '<b>Economia de escala</b>: uma empresa custa menos.' },
+    { id: 'fm-c9', f: 'Três funções do governo?', v: '• <b>Alocativa</b><br>• <b>Distributiva</b><br>• <b>Estabilizadora</b>' },
+    { id: 'fm-c10', f: 'Bem meritório é bem público?', v: '<b>Não necessariamente.</b><br>Pode ser rival e excludente.' }
+  ],
+  questoes: [
+    { id: 'fm-ce01', b: 'Cebraspe', tipo: 'CE', s: 'bem', d: 2, k: 'fm-c1', pg: 'c', q: 'Bem público, em economia, é aquele produzido pelo governo, independentemente de suas características de consumo.', gab: 'E', x: ['produzido pelo governo', 'não rival e não excludente'], com: '<b>O correto seria:</b> o que define o bem público é o <b>consumo</b>: não rival e não excludente. Um bem produzido pelo governo pode ser privado, no sentido econômico.' },
+    { id: 'fm-ce02', b: 'Cebraspe', tipo: 'CE', s: 'bem', d: 2, k: 'fm-c2', q: 'A possibilidade de usar um bem sem pagar por ele faz com que o mercado tenda a ofertar bens públicos em quantidade inferior à eficiente.', gab: 'C', com: 'É o problema do <b>carona</b>: todos esperam que o outro pague, e a oferta privada fica baixa.' },
+    { id: 'fm-ce03', b: 'Cebraspe', tipo: 'CE', s: 'ext', d: 2, k: 'fm-c4', pg: 'i', q: 'Na presença de externalidade negativa na produção, o mercado sem intervenção tende a produzir menos do que a quantidade socialmente eficiente.', gab: 'E', x: ['menos', 'mais'], com: '<b>O correto seria:</b> tende a produzir <b>mais</b>. Quem polui não leva em conta o custo que impõe aos outros.' },
+    { id: 'fm-ce04', b: 'Cebraspe', tipo: 'CE', s: 'ext', d: 3, k: 'fm-c6', pg: 'x', q: 'Segundo o teorema de Coase, a negociação privada resolve as externalidades de forma eficiente ainda que os custos de transação sejam elevados.', gab: 'E', x: ['ainda que os custos de transação sejam elevados', 'desde que os custos de transação sejam baixos'], com: '<b>O correto seria:</b> o teorema supõe custos de transação <b>baixos</b> ou nulos e direitos bem definidos. Com custos altos, o acordo pode não ocorrer.' },
+    { id: 'fm-ce05', b: 'Cebraspe', tipo: 'CE', s: 'inf', d: 2, k: 'fm-c7', q: 'A pessoa que, depois de contratar seguro residencial, deixa de trancar as portas exemplifica o problema do risco moral.', gab: 'C', com: 'A mudança de <b>comportamento</b> ocorre <b>depois</b> do contrato e não é vista pela seguradora.' },
+    { id: 'fm-ce06', b: 'Cebraspe', tipo: 'CE', s: 'inf', d: 3, k: 'fm-c7', pg: 'c', q: 'A seleção adversa decorre de ações ocultas praticadas depois da assinatura do contrato.', gab: 'E', x: ['ações ocultas praticadas depois da assinatura do contrato', 'características ocultas existentes antes da assinatura do contrato'], com: '<b>O correto seria:</b> vem de <b>características ocultas</b>, <b>antes</b> do contrato. Ação oculta depois dele é <b>risco moral</b>.' },
+    { id: 'fm-ce07', b: 'Cebraspe', tipo: 'CE', s: 'mon', d: 2, k: 'fm-c8', q: 'O monopólio natural ocorre quando, em razão de economias de escala, uma única empresa atende ao mercado com custo menor do que duas ou mais empresas.', gab: 'C', com: 'Duplicar a estrutura sairia mais caro, como nas redes de <b>água</b> e <b>esgoto</b>.' },
+    { id: 'fm-ce08', b: 'Cebraspe', tipo: 'CE', s: 'mon', d: 3, k: 'fm-c10', q: 'Um bem meritório, como a educação, pode ser rival e excludente.', gab: 'C', com: 'Uma vaga ocupada não serve a outro aluno, e é possível barrar quem não paga. O governo o estimula por seu <b>valor social</b>.' },
+    { id: 'fm-ce09', b: 'Cebraspe', tipo: 'CE', s: 'fun', d: 2, k: 'fm-c9', pg: 'c', q: 'O uso de tributação progressiva combinada com transferências aos mais pobres está associado, principalmente, à função alocativa do governo.', gab: 'E', x: ['alocativa', 'distributiva'], com: '<b>O correto seria:</b> é a função <b>distributiva</b>, que busca melhorar a divisão da renda. A alocativa oferece bens e corrige falhas.' },
+    { id: 'fm-fgv01', b: 'FGV', tipo: 'ME', s: 'bem', d: 2, k: 'fm-c3', pg: 'c-ccc', q: 'Em uma área de mar aberto, qualquer pescador pode entrar, e cada peixe retirado deixa de estar disponível para os demais. Os peixes dessa área são exemplo de:',
+      alt: ['bem público;', 'recurso comum;', 'bem de clube;', 'bem privado;', 'bem meritório.'], gab: 1, com: 'É <b>rival</b> (um tira do outro), mas <b>não excludente</b> (não dá para barrar). É <b>recurso comum</b>.', ex: ['O bem público não é rival.', '', 'O bem de clube não é rival e é excludente.', 'O bem privado é excludente.', 'É o que a sociedade estimula por seu valor, como a educação.'] },
+    { id: 'fm-fgv02', b: 'FGV', tipo: 'ME', s: 'ext', d: 2, k: 'fm-c4', pg: 'iicx-', q: 'Uma indústria lança resíduos em um rio e prejudica pescadores que não têm relação com ela. Para levar a produção ao nível socialmente eficiente, uma medida adequada é:',
+      alt: ['subsidiar a produção da indústria;', 'reduzir o imposto pago pela indústria;', 'oferecer a produção como bem público;', 'fixar preço máximo para o produto da indústria;', 'cobrar imposto por unidade, equivalente ao dano externo.'], gab: 4, com: 'O imposto faz a empresa sentir o <b>custo externo</b> que causa. É o imposto de <b>Pigou</b>.', ex: ['O subsídio aumentaria a poluição.', 'O custo privado cairia, e a poluição aumentaria.', 'O produto da indústria não vira bem público.', 'A medida não faz a empresa arcar com o dano.', ''] },
+    { id: 'fm-fgv03', b: 'FGV', tipo: 'ME', s: 'inf', d: 2, k: 'fm-c7', pg: 'xx-xc', q: 'Uma seguradora de saúde percebeu que, com um preço único, só as pessoas com maior risco de adoecer contratavam o plano. O problema é conhecido como:',
+      alt: ['externalidade positiva;', 'monopólio natural;', 'seleção adversa;', 'tragédia dos comuns;', 'risco moral.'], gab: 2, com: 'Quem conhece o próprio risco e entra <b>antes</b> do contrato gera <b>seleção adversa</b>.', ex: ['Não há benefício a terceiros fora do contrato.', 'O problema não vem de economia de escala.', '', 'Não há recurso comum usado em excesso.', 'Seria mudança de comportamento depois do contrato.'] },
+    { id: 'fm-fgv04', b: 'FGV', tipo: 'ME', s: 'fun', d: 2, k: 'fm-c9', pg: '-cccx', q: 'Em uma recessão, o governo federal ampliou gastos com obras e reduziu tributos temporariamente, para conter o desemprego. A medida expressa, principalmente, a função:',
+      alt: ['estabilizadora, por atuar sobre o nível de emprego;', 'distributiva, por transferir renda aos mais pobres;', 'alocativa, por oferecer bens públicos;', 'regulatória, por fixar regras ao setor privado;', 'arrecadatória, por ampliar a receita pública.'], gab: 0, com: 'A função <b>estabilizadora</b> atua sobre <b>emprego</b>, preços e crescimento.', ex: ['', 'A medida não foi dirigida à divisão da renda.', 'As obras são o meio; o objetivo foi conter o desemprego.', 'Não houve regra de conduta.', 'Houve redução de tributos.'] },
+    { id: 'fm-fgv05', b: 'FGV', tipo: 'ME', s: 'ext', d: 3, k: 'fm-c5', pg: 'kix-k', q: 'O benefício privado de uma vacina é de R$ 40, e o benefício externo, para terceiros, é de R$ 30. O custo de cada dose é de R$ 60 e é cobrado integralmente da pessoa. Sem intervenção, é correto afirmar que:',
+      alt: ['a dose é eficiente e será comprada, pois 70 supera 60;', 'há externalidade negativa, a ser corrigida com imposto;', 'a dose é ineficiente, pois 40 é menor que 60;', 'a dose é eficiente, mas não será comprada;', 'um subsídio de R$ 10 basta para levar à compra.'], gab: 3, com: 'Benefício social: 40 + 30 = <b>70</b>, maior que o custo de 60. Mas a pessoa só considera <b>40</b> e não compra.', ex: ['A pessoa não leva em conta os 30 de terceiros.', 'O efeito sobre terceiros é positivo.', 'A eficiência considera também o benefício externo.', '', 'O preço cairia a 50, ainda acima de 40.'] },
+    { id: 'fm-fgv06', b: 'FGV', tipo: 'ME', s: 'mon', d: 3, k: 'fm-c8', pg: 'x-ixx', q: 'Uma cidade é atendida por uma só rede de distribuição de água, com custo fixo muito alto e custo médio que cai conforme aumenta o número de ligações. A solução mais adequada, sob a ótica da eficiência, é:',
+      alt: ['proibir a cobrança de tarifa, por ser bem público;', 'manter uma só empresa, com regulação de preço e qualidade;', 'dividir a rede entre várias empresas concorrentes;', 'deixar a empresa fixar livremente o preço;', 'criar imposto por ligação, para reduzir o consumo.'], gab: 1, com: 'Dividir o serviço <b>duplicaria</b> a rede e elevaria o custo. O caminho usual é <b>uma empresa regulada</b>.', ex: ['A água encanada é rival e excludente.', '', 'Perderia a economia de escala.', 'O monopolista tenderia a cobrar mais e produzir menos.', 'Não há dano externo a corrigir no caso.'] },
+    { id: 'fm-fgv07', b: 'FGV', tipo: 'ME', s: 'inf', d: 3, k: 'fm-c7', pg: 'icxx-', q: 'Um vendedor de carros usados passou a oferecer garantia de um ano para mostrar que seus veículos são bons. Na teoria da informação assimétrica, essa atitude é exemplo de:',
+      alt: ['captura regulatória;', 'filtragem;', 'risco moral;', 'carona;', 'sinalização.'], gab: 4, com: 'Quem <b>sabe mais</b> (o vendedor) <b>mostra</b> a qualidade. É a <b>sinalização</b>, que reduz a seleção adversa.', ex: ['É a influência do setor regulado sobre o regulador.', 'Nela, a iniciativa é de quem sabe menos.', 'É mudança de comportamento depois do contrato.', 'É o uso de um bem sem pagar.', ''] },
+    { id: 'fm-fcc01', b: 'FCC', tipo: 'ME', s: 'bem', d: 2, k: 'fm-c1', pg: 'xx-ix', q: 'São características do bem público puro',
+      alt: ['rivalidade e exclusão.', 'rivalidade e não exclusão.', 'não rivalidade e não exclusão.', 'não rivalidade e exclusão.', 'produção estatal e preço zero.'], gab: 2, com: 'O consumo de um <b>não reduz</b> o do outro, e <b>não dá para barrar</b> quem não paga.', ex: ['São as do bem privado.', 'São as do recurso comum.', '', 'São as do bem de clube.', 'Quem produz e quanto se cobra não definem o bem público.'] },
+    { id: 'fm-fcc02', b: 'FCC', tipo: 'ME', s: 'ext', d: 2, k: 'fm-c5', pg: '-icix', q: 'Em presença de externalidade positiva no consumo, o mercado sem intervenção',
+      alt: ['consome menos do que o eficiente, o que pode justificar subsídio.', 'consome mais do que o eficiente, o que justifica subsídio.', 'atinge o nível eficiente, sem necessidade de intervenção.', 'consome mais do que o eficiente, o que justifica imposto.', 'deixa de existir, por falta de preço.'], gab: 0, com: 'Quem decide só olha o próprio ganho. O consumo fica <b>abaixo</b> do ideal, e o <b>subsídio</b> ajuda a corrigir.', ex: ['', 'O consumo fica abaixo do eficiente.', 'O benefício a terceiros não é considerado.', 'É o que ocorre com externalidade negativa.', 'O mercado existe, mas com quantidade insuficiente.'] },
+    { id: 'fm-fcc03', b: 'FCC', tipo: 'ME', s: 'fun', d: 2, k: 'fm-c9', pg: 'xcc-x', q: 'A oferta de iluminação pública pelo Município está associada, principalmente, à função',
+      alt: ['monetária.', 'distributiva.', 'estabilizadora.', 'alocativa.', 'legislativa.'], gab: 3, com: 'A função <b>alocativa</b> cobre a oferta de bens que o mercado não ofereceria bem.', ex: ['Não é uma das três funções clássicas.', 'Trata da divisão da renda.', 'Trata de emprego, preços e crescimento.', '', 'É função de Poder, e não função econômica do governo.'] },
+    { id: 'fm-fcc04', b: 'FCC', tipo: 'ME', s: 'inf', d: 2, k: 'fm-c7', pg: 'c-ccx', q: 'O segurado que passa a dirigir com menos cuidado por ter contratado seguro do veículo ilustra o conceito de',
+      alt: ['seleção adversa.', 'risco moral.', 'bem de clube.', 'externalidade positiva.', 'monopólio natural.'], gab: 1, com: 'É <b>ação oculta</b>, <b>depois</b> do contrato: risco moral.', ex: ['É característica oculta antes do contrato.', '', 'É tipo de bem, excludente e não rival.', 'O efeito não é um benefício a terceiros.', 'É caso de economia de escala.'] },
+    { id: 'fm-fcc05', b: 'FCC', tipo: 'ME', s: 'mon', d: 2, k: 'fm-c8', pg: 'xxxx-', q: 'É condição típica do monopólio natural',
+      alt: ['a existência de muitos vendedores pequenos.', 'a informação perfeita dos consumidores.', 'o custo fixo próximo de zero.', 'a livre entrada e saída de empresas.', 'a presença de economias de escala relevantes.'], gab: 4, com: 'Com muita escala, o <b>custo médio cai</b>, e uma empresa só atende melhor.', ex: ['É marca da concorrência.', 'Não é o que caracteriza esse caso.', 'O custo fixo é alto.', 'A entrada é difícil.', ''] },
+    { id: 'fm-fcc06', b: 'FCC', tipo: 'ME', s: 'bem', d: 3, k: 'fm-c3', pg: 'cx-xc', q: 'Um serviço de vídeo por assinatura, em que o acesso de um usuário não reduz o dos demais, é classificado, economicamente, como',
+      alt: ['bem público puro.', 'recurso comum.', 'bem de clube.', 'bem privado puro.', 'bem inferior.'], gab: 2, com: 'É <b>excludente</b>, porque exige assinatura, e <b>não rival</b>. É <b>bem de clube</b>.', ex: ['O acesso pode ser barrado.', 'O recurso comum é rival e não excludente.', '', 'Falta a rivalidade.', 'A classificação depende da reação à renda.'] },
+    { id: 'fm-fcc07', b: 'FCC', tipo: 'ME', s: 'ext', d: 3, k: 'fm-c6', pg: '-xxxx', q: 'É condição para a solução de externalidades por negociação privada, conforme o teorema de Coase,',
+      alt: ['a definição clara dos direitos de propriedade.', 'a criação prévia de imposto sobre o poluidor.', 'a propriedade estatal dos recursos envolvidos.', 'a existência de grande número de afetados.', 'a distribuição igual da renda entre as partes.'], gab: 0, com: 'As partes só chegam a um bom acordo se souberem <b>quem tem o direito</b> e se negociar <b>custar pouco</b>.', ex: ['', 'Essa é a solução de Pigou.', 'O teorema não exige propriedade do Estado.', 'Isso dificulta a negociação.', 'O teorema não faz essa exigência.'] },
+    { id: 'fm-fcc08', b: 'FCC', tipo: 'ME', s: 'mon', d: 3, k: 'fm-c10', pg: 'xxx-x', q: 'Em relação aos bens meritórios, é correto afirmar que',
+      alt: ['são, por definição, não rivais e não excludentes.', 'têm consumo desestimulado pelo governo.', 'só podem ser produzidos por empresas estatais.', 'podem ser ofertados pelo mercado, mas em quantidade considerada insuficiente.', 'geram, necessariamente, externalidade negativa.'], gab: 3, com: 'Eles são estimulados por seu <b>valor social</b>. O mercado até os oferece, mas em quantidade considerada baixa.', ex: ['Essa é a definição de bem público puro.', 'O governo estimula o consumo.', 'A produção privada também é possível.', '', 'Costumam gerar efeitos positivos.'] }
+  ]
+});
